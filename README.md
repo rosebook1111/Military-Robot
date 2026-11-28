@@ -74,7 +74,8 @@ Check the module's documentation and pin labels before connecting it. Do not ass
 
 ## Project photograph
 
-See `images/military_robot.jpg`.
+<img width="4080" height="2296" alt="IMG-20250810-WA0013" src="https://github.com/user-attachments/assets/248f28dd-b690-4aa1-b3f3-cd1ef2ffa268" />
+
 
 ## Development notes
 
